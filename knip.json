@@ -2,5 +2,11 @@
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "include": ["files", "dependencies", "devDependencies", "unlisted", "unresolved"],
   "entry": ["server.ts", "app.tsx"],
-  "ignoreDependencies": ["esbuild", "@tailwindcss/node", "@tailwindcss/oxide", "tailwindcss"]
+  "ignoreDependencies": [
+    "esbuild",
+    "@tailwindcss/node",
+    "@tailwindcss/oxide",
+    "tailwindcss",
+    "@interfere/landmines"
+  ]
 }
